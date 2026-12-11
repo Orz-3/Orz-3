@@ -30,9 +30,9 @@ custom_proxy_group=黑白名单`select`[]全球加速`[]DIRECT
 
 custom_proxy_group=香港节点`fallback`(港|HK|Hong Kong)`http://www.gstatic.com/generate_204`300
 custom_proxy_group=台湾节点`fallback`(台|TW|(?i)Taiwan)`http://www.gstatic.com/generate_204`300
-custom_proxy_group=日本节点`fallback`(日|JP|(?i)Japan)`http://www.gstatic.com/generate_204`300
+custom_proxy_group=日本节点`fallback`(本|JP|(?i)Japan)`http://www.gstatic.com/generate_204`300
 custom_proxy_group=韩国节点`fallback`(韩|KR|(?i)Korea)`http://www.gstatic.com/generate_204`300
-custom_proxy_group=狮城节点`fallback`(新|狮|獅|SG|(?i)Singapore)`http://www.gstatic.com/generate_204`300
+custom_proxy_group=狮城节点`fallback`(坡|SG|(?i)Singapore)`http://www.gstatic.com/generate_204`300
 custom_proxy_group=美国节点`fallback`(美|US|(?i)States|American)`http://www.gstatic.com/generate_204`300
 custom_proxy_group=特殊节点`select`(?!(港|台|本|韩|坡|美))
 
