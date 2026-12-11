@@ -1,9 +1,5 @@
 [custom]
 
-custom_proxy_group=!!import:snippets/groups.toml
-rename_node=!!import:snippets/rename_node.toml
-ruleset=!!import:snippets/rulesets.toml
-
 ruleset=DIRECT,https://raw.githubusercontent.com/staoran/ACL4SSR/master/Clash/LocalAreaNetwork.list
 ruleset=DIRECT,https://raw.githubusercontent.com/staoran/ACL4SSR/master/Clash/UnBan.list
 ruleset=REJECT,https://raw.githubusercontent.com/staoran/ACL4SSR/master/Clash/BanAD.list
